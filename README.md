@@ -6,12 +6,6 @@
 
 🌐 **Portfolio and contact:** [ndoubismarck.github.io](https://ndoubismarck.github.io)
 
-## Hire me or get in touch
-
-| [Hire me on Fiverr](https://www.fiverr.com/ndoubismarck) | [Hire me on Contra](https://contra.com/ndoubismarck) | [Get in touch on Whop](https://whop.com/ndoubismarck) | [Connect on LinkedIn](https://www.linkedin.com/in/ndoubismarck) |
-|:---:|:---:|:---:|:---:|
-| <a href="https://www.fiverr.com/ndoubismarck"><img src="https://ndoubismarck.github.io/logos/fiverr-icon.png" alt="Hire me on Fiverr" height="40"/></a> | <a href="https://contra.com/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/contra-white.svg"/><img src="https://ndoubismarck.github.io/logos/contra.svg" alt="Hire me on Contra" height="40"/></picture></a> | <a href="https://whop.com/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/whop-white.svg"/><img src="https://ndoubismarck.github.io/logos/whop.svg" alt="Get in touch on Whop" height="40"/></picture></a> | <a href="https://www.linkedin.com/in/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/linkedin-white.png"/><img src="https://ndoubismarck.github.io/logos/linkedin.png" alt="Connect on LinkedIn" height="40"/></picture></a> |
-
 ## About
 
 Full-stack developer with 10+ years of building and running production software across web, mobile and desktop.
@@ -22,6 +16,12 @@ I also build AI agents, RAG systems and chatbots, evaluate LLMs, and automate wo
 
 - 💼 Open to freelance projects, contracts and remote roles
 - 🤝 Happy to collaborate on Go, Vue, Flutter and AI automation projects
+
+## Hire me or get in touch
+
+| [Hire me on Fiverr](https://www.fiverr.com/ndoubismarck) | [Hire me on Contra](https://contra.com/ndoubismarck) | [Get in touch on Whop](https://whop.com/ndoubismarck) | [Connect on LinkedIn](https://www.linkedin.com/in/ndoubismarck) |
+|:---:|:---:|:---:|:---:|
+| <a href="https://www.fiverr.com/ndoubismarck"><img src="https://ndoubismarck.github.io/logos/fiverr-icon.png" alt="Hire me on Fiverr" height="40"/></a> | <a href="https://contra.com/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/contra-white.svg"/><img src="https://ndoubismarck.github.io/logos/contra.svg" alt="Hire me on Contra" height="40"/></picture></a> | <a href="https://whop.com/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/whop-white.svg"/><img src="https://ndoubismarck.github.io/logos/whop.svg" alt="Get in touch on Whop" height="40"/></picture></a> | <a href="https://www.linkedin.com/in/ndoubismarck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ndoubismarck.github.io/logos/linkedin-white.png"/><img src="https://ndoubismarck.github.io/logos/linkedin.png" alt="Connect on LinkedIn" height="40"/></picture></a> |
 
 ## Featured work
 
